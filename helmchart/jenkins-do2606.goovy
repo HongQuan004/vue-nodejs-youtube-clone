@@ -14,7 +14,7 @@ pipeline {
         FULL_IMAGE     = "${ECR_URL}/${IMAGE_NAME}:${IMAGE_TAG}"
         
         // --- Cấu hình K8s ---
-        NAMESPACE      = "tvtien-ns"
+        NAMESPACE      = "quan-ns"
         HELM_PATH      = "./helmchart"
         VALUES_FILE    = "${HELM_PATH}/values-do2606.yaml"
     }
